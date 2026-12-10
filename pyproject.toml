@@ -1,0 +1,16 @@
+[project]
+name = "isobar"
+version = "0.1.0"
+description = "A tiny transformer weather forecaster with Geometric Attention Bias"
+authors = [
+    { name = "Deven Joshi", email = "deven9852@gmail.com" }
+]
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "mlx>=0.32",
+    "numpy>=2.5.5",
+    "xarray>=2025.1",
+    "zarr>=3.0",
+    "gcsfs>=2025.1",
+]
