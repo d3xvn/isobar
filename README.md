@@ -3,8 +3,8 @@
 A **3.4M-parameter** transformer that forecasts the global weather up to 10 days ahead, one
 6-hour step at a time. On the 5.625° WeatherBench grid its 3-day forecast of 500 hPa
 geopotential scores an error of **211**, lower than the published results of
-[ClimaX](https://arxiv.org/abs/2301.10343) (~100M parameters, 244) and the
-[Rasp & Thuerey ResNet](https://arxiv.org/abs/2008.08626) (~6M, 314). The test years differ;
+[ClimaX](https://arxiv.org/abs/2301.10343) (about 100M parameters, 244) and the
+[Rasp & Thuerey ResNet](https://arxiv.org/abs/2008.08626) (about 6M, 314). The test years differ;
 see [How it compares](#how-it-compares).
 
 **[Weights on Hugging Face](https://huggingface.co/d3xvn/isobar)**, also included here in [`weights/`](weights).
