@@ -7,6 +7,8 @@ geopotential scores an error of **211**, lower than the published results of
 [Rasp & Thuerey ResNet](https://arxiv.org/abs/2008.08626) (~6M, 314). The test years differ;
 see [How it compares](#how-it-compares).
 
+**[Weights on Hugging Face](https://huggingface.co/d3xvn/isobar)**, also included here in [`weights/`](weights).
+
 It was trained from scratch on a single MacBook (M4 Pro) in about 4 hours on ERA5 reanalysis
 from [WeatherBench 2](https://sites.research.google/weatherbench/). It's a follow-up to
 [Pawn](https://github.com/d3xvn/pawn), and uses the same transformer recipe and Geometric
